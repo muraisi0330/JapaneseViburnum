@@ -24,7 +24,7 @@ public class EnemyVision : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-       
+        MoveHead();
     }
     //プレイヤーの位置を取得する関数
   
@@ -92,6 +92,7 @@ public class EnemyVision : MonoBehaviour
         Gizmos.color = Color.blue;  // 両端は青で描く
         Gizmos.DrawRay(this.transform.position, rightBorder * viewDistance);
         Gizmos.DrawRay(this.transform.position, leftBorder * viewDistance);
+       
     }
 
     //頭を動かすための関数

@@ -1523,6 +1523,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &24718456
 AudioSource:
@@ -3927,6 +3928,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &93657950
 AudioSource:
@@ -13142,6 +13144,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &314637625
 AudioSource:
@@ -14685,6 +14688,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &354607971
 AudioSource:
@@ -14887,6 +14891,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   behaviour:
   - {fileID: 358922373}
+  lockings: []
   key: {fileID: 836378627}
   countText: {fileID: 904477313}
   textToDisplay: {fileID: 904477312}
@@ -16031,6 +16036,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &382522443
 AudioSource:
@@ -19433,6 +19439,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &453248277
 AudioSource:
@@ -20704,6 +20711,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &476085583
 AudioSource:
@@ -20914,6 +20922,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &479434629
 AudioSource:
@@ -22724,6 +22733,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &523197501
 AudioSource:
@@ -24040,6 +24050,7 @@ MonoBehaviour:
   homeScreen: {fileID: 550189212}
   pauseScreen: {fileID: 1144065757}
   settingsScreen: {fileID: 1021079339}
+  settingsScreenPrefab: {fileID: 0}
   player: {fileID: 1544433951}
   audioSettingsScript: {fileID: 550189218}
   loadingUI: {fileID: 3320538862111282247}
@@ -26906,6 +26917,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &625661313
 AudioSource:
@@ -27206,6 +27218,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 0}
 --- !u!65 &630787137
 BoxCollider:
@@ -28838,6 +28851,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &673678611
 AudioSource:
@@ -30317,7 +30331,7 @@ Mesh:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: pb_Mesh-28056
+  m_Name: pb_Mesh-11338332
   serializedVersion: 10
   m_SubMeshes:
   - serializedVersion: 2
@@ -40067,6 +40081,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &942796558
 AudioSource:
@@ -40759,6 +40774,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &955921850
 AudioSource:
@@ -45547,6 +45563,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &1055566584
 AudioSource:
@@ -46446,6 +46463,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &1067431230
 AudioSource:
@@ -49951,6 +49969,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &1136450395
 AudioSource:
@@ -52512,6 +52531,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   passwordObject: []
   startupVoice: {fileID: 0}
+  moveDistance: 4
 --- !u!65 &1193672402
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -60383,6 +60403,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &1398410499
 AudioSource:
@@ -68913,6 +68934,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &1591252965
 AudioSource:
@@ -74975,6 +74997,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &1701068417
 AudioSource:
@@ -79541,7 +79564,7 @@ PrefabInstance:
       objectReference: {fileID: 710579702}
     - target: {fileID: 2142098032938272448, guid: 70f4c9d26f768784489882926668499a, type: 3}
       propertyPath: m_VersionIndex
-      value: 4378
+      value: 4381
       objectReference: {fileID: 0}
     - target: {fileID: 2142098032938272448, guid: 70f4c9d26f768784489882926668499a, type: 3}
       propertyPath: m_SelectedEdges.Array.size
@@ -80325,7 +80348,7 @@ PrefabInstance:
       objectReference: {fileID: 1877309088}
     - target: {fileID: 5318784457577573028, guid: 70f4c9d26f768784489882926668499a, type: 3}
       propertyPath: m_VersionIndex
-      value: 4456
+      value: 4459
       objectReference: {fileID: 0}
     - target: {fileID: 5785308258552444565, guid: 70f4c9d26f768784489882926668499a, type: 3}
       propertyPath: m_Mesh
@@ -82052,6 +82075,7 @@ MonoBehaviour:
   isOpen: 0
   isTouching: 0
   isLocked: 0
+  isMoving: 0
   sound1: {fileID: 8300000, guid: be6a4d1e7f12b0d4ba195f9cf8b8e5e2, type: 3}
 --- !u!82 &1839565978
 AudioSource:
@@ -83932,7 +83956,7 @@ Mesh:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: pb_Mesh-28042
+  m_Name: pb_Mesh-11338318
   serializedVersion: 10
   m_SubMeshes:
   - serializedVersion: 2
@@ -90534,6 +90558,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   behaviour:
   - {fileID: 0}
+  lockings: []
   key: {fileID: 669294832}
   countText: {fileID: 904477313}
   textToDisplay: {fileID: 904477312}

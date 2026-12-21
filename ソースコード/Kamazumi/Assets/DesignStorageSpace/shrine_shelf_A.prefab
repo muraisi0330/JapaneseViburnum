@@ -14,7 +14,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 8
   m_IsActive: 1
 --- !u!4 &6804047966450765807
 Transform:
@@ -98,6 +98,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: pottery_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 9011094444769075510, guid: aaa810c45c094424eb3451ad1e72abb3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: aaa810c45c094424eb3451ad1e72abb3, type: 3}
 --- !u!4 &8598871331450718897 stripped
@@ -115,6 +119,10 @@ PrefabInstance:
     - target: {fileID: 1721359909659184446, guid: 10decc20c56659345b26b887e2cddc07, type: 3}
       propertyPath: m_Name
       value: pottery_04
+      objectReference: {fileID: 0}
+    - target: {fileID: 1721359909659184446, guid: 10decc20c56659345b26b887e2cddc07, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 2065092960242227076, guid: 10decc20c56659345b26b887e2cddc07, type: 3}
       propertyPath: m_RootOrder
@@ -222,6 +230,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: pottery_01 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 9011094444769075510, guid: aaa810c45c094424eb3451ad1e72abb3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: aaa810c45c094424eb3451ad1e72abb3, type: 3}
 --- !u!4 &7316128642067311020 stripped
@@ -239,6 +251,10 @@ PrefabInstance:
     - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_Name
       value: wooden_box_01 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5523256081446069515, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_RootOrder
@@ -306,6 +322,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: wooden_box_01
       objectReference: {fileID: 0}
+    - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5523256081446069515, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_RootOrder
       value: 6
@@ -368,6 +388,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: wooden_box_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5523256081446069515, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_RootOrder
       value: 7
@@ -426,6 +450,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 6804047966450765807}
     m_Modifications:
+    - target: {fileID: 2839344378500891038, guid: 0dc28ccfd255095478f9e3555ce230d1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3183112583594646308, guid: 0dc28ccfd255095478f9e3555ce230d1, type: 3}
       propertyPath: m_RootOrder
       value: 3
@@ -614,6 +642,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: pottery_02 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 693338625237851648, guid: 398da80008a1ba44384fc8e8a159efe5, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 398da80008a1ba44384fc8e8a159efe5, type: 3}
 --- !u!4 &7271212852776726743 stripped
@@ -631,6 +663,10 @@ PrefabInstance:
     - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_Name
       value: wooden_box_01 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5523256081446069515, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_RootOrder
@@ -698,6 +734,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: wooden_box_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5523256081446069515, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_RootOrder
       value: 10
@@ -763,6 +803,10 @@ PrefabInstance:
     - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_Name
       value: wooden_box_01 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5182900485772525489, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5523256081446069515, guid: f83c9f1e9bbd35046be2426e4e8c1761, type: 3}
       propertyPath: m_RootOrder

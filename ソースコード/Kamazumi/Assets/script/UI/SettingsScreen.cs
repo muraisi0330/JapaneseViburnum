@@ -13,8 +13,7 @@ public class SettingsScreen : MonoBehaviour
     public GameObject player;
     public AudioSettingsScript　audioSettingsScript;
 
-    // ロードの進捗状況を表示するUIなど
-    public LoadingScreenManager loadingUI;
+  
     // Start is called before the first frame update
     void Start()
     {
@@ -57,7 +56,7 @@ public class SettingsScreen : MonoBehaviour
     //タイトル画面に戻る関数
     public void OnQuitGameClicked()
     {
-        loadingUI.StartLoad("Title Scene");
+        LoadingScreenManager.Instance.StartLoad("Title Scene");
         Time.timeScale = 1;
     }
     public void OnQuitGameClicked2()

@@ -6,8 +6,7 @@ public class ClearJudgmentScript : MonoBehaviour
     // ロードするシーンの名前
     public string sceneName;
 
-    // ロードの進捗状況を表示するUIなど
-    public LoadingScreenManager loadingUI;
+   
 
  
 
@@ -17,7 +16,7 @@ public class ClearJudgmentScript : MonoBehaviour
         //当たり判定の処理
         if (other.gameObject.tag == "Player")
         {
-            loadingUI.StartLoad(sceneName);
+            LoadingScreenManager.Instance.StartLoad(sceneName);
         }
     }
 }

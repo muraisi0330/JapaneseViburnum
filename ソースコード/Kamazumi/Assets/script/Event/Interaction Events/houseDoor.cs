@@ -9,6 +9,9 @@ public class houseDoor : InteractionEvents
     private GameObject Fade_in;
     [SerializeField]
     private GameObject　stage;
+    [SerializeField]
+    private GameObject　gimmick;
+
     GameObject player;
 
     [SerializeField]
@@ -35,6 +38,7 @@ public class houseDoor : InteractionEvents
                  player.transform.position = teleportPoint.position;
                  player.transform.rotation = teleportPoint.rotation;
                  taskUIScript.UpdateTaskUI(2);
+                 gimmick.SetActive(true);
              });
          
     }

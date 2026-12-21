@@ -2,8 +2,7 @@
 
 public class GameOverScreen : MonoBehaviour
 {
-    // ロードの進捗状況を表示するUIなど
-    public LoadingScreenManager loadingUI;
+    
    
     // Start is called before the first frame update
     void Start()
@@ -16,11 +15,11 @@ public class GameOverScreen : MonoBehaviour
         Time.timeScale = 1.0f;
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
-        loadingUI.StartLoad("SampleScene");
+        LoadingScreenManager.Instance.StartLoad("SampleScene");
     }
     public void Password2()
     {
-        loadingUI.StartLoad("Title Scene");
+        LoadingScreenManager.Instance.StartLoad("Title Scene");
     }
 
   

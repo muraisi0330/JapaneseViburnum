@@ -16,8 +16,7 @@ public class ClearUIScript : MonoBehaviour
     // ロードするシーンの名前
     public string sceneName;
 
-    // ロードの進捗状況を表示するUIなど
-    public LoadingScreenManager loadingUI;
+   
 
     // Start is called before the first frame update
     void Start()
@@ -38,6 +37,6 @@ public class ClearUIScript : MonoBehaviour
     {
         if (rectTransform.anchoredPosition.y <= changeScenePositionYThreshold) return;
         if (!Input.anyKeyDown) return;
-        loadingUI.StartLoad(sceneName);
+        LoadingScreenManager.Instance.StartLoad(sceneName);
     }
 }

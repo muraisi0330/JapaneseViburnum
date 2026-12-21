@@ -17,7 +17,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 8
   m_IsActive: 1
 --- !u!4 &7587759693925463675
 Transform:
@@ -95,5 +95,5 @@ BoxCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Size: {x: 7.191151, y: 2.6282666, z: 0.762602}
-  m_Center: {x: 0, y: 1.3141333, z: 0}
+  m_Size: {x: 7.191151, y: 1.0696487, z: 0.762602}
+  m_Center: {x: 0, y: 0.5348244, z: 0}

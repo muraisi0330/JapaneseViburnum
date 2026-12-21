@@ -9,8 +9,7 @@ public class title : MonoBehaviour
     public static float num = 5;
     [SerializeField] AudioSettingsScript audioSettingsScript;
 
-    // ロードの進捗状況を表示するUIなど
-    public LoadingScreenManager loadingUI;
+   
    
     // Start is called before the first frame update
     void Start()
@@ -26,7 +25,7 @@ public class title : MonoBehaviour
         Time.timeScale = 1.0f;
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
-        loadingUI.StartLoad("SampleScene");
+        LoadingScreenManager.Instance.StartLoad("SampleScene");
     }
 
     

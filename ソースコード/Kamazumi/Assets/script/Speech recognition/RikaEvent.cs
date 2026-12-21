@@ -7,10 +7,10 @@ public class RikaEvent : KeywordTest
 
     [SerializeField] AudioSource audioSource;
     // Update is called once per frame
-  
+
     public override void Events()
     {
-       audioSource.Play();
+        audioSource.Play();
       Debug.Log("RikaEvent");
     }
 }

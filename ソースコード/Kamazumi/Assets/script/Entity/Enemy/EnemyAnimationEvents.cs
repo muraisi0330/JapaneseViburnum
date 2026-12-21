@@ -8,8 +8,7 @@ public class EnemyAnimationEvents : MonoBehaviour
     [SerializeField]
     AudioClip footstepSound;
 
-    [SerializeField]
-    LoadingScreenManager ioadingScreenScript;
+ 
 
     // Start is called before the first frame update
     void Start()
@@ -22,6 +21,6 @@ public class EnemyAnimationEvents : MonoBehaviour
     }
     public void PlayFootstepSound2()
     {
-        ioadingScreenScript.StartLoad("GameOverScene");
+        LoadingScreenManager.Instance.StartLoad("GameOverScene");
     }
 }

@@ -1,7 +1,8 @@
-﻿using UnityEngine;
+﻿using DG.Tweening;
+using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.Playables;
-using DG.Tweening;
+using UnityEngine.UIElements;
 
 [RequireComponent(typeof(NavMeshAgent), typeof(Animator))]
 public class Enemy : MonoBehaviour
@@ -320,21 +321,19 @@ public class Enemy : MonoBehaviour
     void OnTriggerEnter(Collider other)
     {
         if(!other.gameObject.CompareTag("Player")) return;
-        
         GameOver();
     }
-
-
+   
 
     void GameOver()
     {
         currentState = State.GameOver;
-
+      
         agent.isStopped = true;
         animator.SetBool(animRun, false);
         //プレイヤーの方を向く
         LookAtPlayer();
-        
+       
 
         if (timeline != null) timeline.Play();
         if (enemyLight != null) enemyLight.SetActive(true);

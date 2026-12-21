@@ -627,7 +627,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "SE,BGM\n\u52B9\u679C\u97F3\u30E9\u30DC\nSpringin\u2019 Sound Stock\n\u9B54\u738B\u9B42\n\u30E6\u30FC\u30D5\u30EB\u30AB"
+  m_Text: "SE,BGM\n\u52B9\u679C\u97F3\u30E9\u30DC ,\u9B54\u738B\u9B42, \u30E6\u30FC\u30D5\u30EB\u30AB\nSpringin\u2019
+    Sound Stock\nVOICEVOX:\u305A\u3093\u3060\u3082\u3093\n"
 --- !u!222 &1177836252
 CanvasRenderer:
   m_ObjectHideFlags: 0
